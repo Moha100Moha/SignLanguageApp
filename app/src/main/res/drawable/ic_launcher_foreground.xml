@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Blue background circle -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0"/>
+
+    <!-- Inner darker blue circle -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,54m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0"/>
+
+    <!-- Letter Ж -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,38 L28,70 L34,70 L34,57 L40,57 L47,70 L54,70 L46,56 L54,38 L47,38 L40,51 L34,51 L34,38 Z"/>
+
+    <!-- Letter Я -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,38 L58,70 L64,70 L64,57 L68,57 L74,70 L80,70 L73,56 C76,54 78,51 78,47 C78,42 74,38 69,38 Z M64,44 L68,44 C71,44 72,45 72,47 C72,50 71,51 68,51 L64,51 Z"/>
+
+</vector>
